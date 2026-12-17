@@ -67,3 +67,11 @@ htmlcov/
 
 # Logs
 *.log
+
+# COFINFAD source data and analytical warehouse (never commit full data extracts)
+data/raw/**/*.csv
+data/interim/
+data/processed/cofinfad/
+*.duckdb
+*.duckdb.wal
+*.parquet
